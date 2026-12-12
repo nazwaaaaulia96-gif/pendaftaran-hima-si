@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website pendaftaran anggota baru HIMA Sistem Informasi.">
+  <title>Pendaftaran Anggota | HIMA SI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda"><span class="brand-icon">✦</span> HIMA<span>SI</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a class="nav-cta" href="#pendaftaran">Daftar Sekarang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">HIMPUNAN MAHASISWA SISTEM INFORMASI</p>
+        <h1>Tumbuh Bersama,<br><span>Berkarya Bersama.</span></h1>
+        <p class="hero-text">Tempat untuk mengembangkan potensi, memperluas relasi, dan menciptakan pengalaman berharga selama masa perkuliahan.</p>
+        <a class="button primary" href="#pendaftaran">Gabung Sekarang <span>→</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Ruang kolaborasi dan pengembangan diri mahasiswa</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi kolaborasi mahasiswa">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-card">
+          <div class="people">♧　♙　♧</div>
+          <div class="art-line wide"></div><div class="art-line"></div>
+          <div class="art-tag">LEARN • CONNECT • GROW</div>
+        </div>
+        <div class="floating-badge badge-top">✦ Ide & Kreativitas</div>
+        <div class="floating-badge badge-bottom">♡ Kolaborasi</div>
+      </div>
+    </section>
+
+    <section class="section container" id="tentang">
+      <div class="section-heading">
+        <p class="eyebrow">KENALI KAMI</p>
+        <h2>Tentang HIMA SI</h2>
+        <p>Organisasi mahasiswa yang menjadi wadah aspirasi, kreativitas, dan pengembangan kemampuan mahasiswa Sistem Informasi.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="card-icon">⌂</div><h3>Profil Organisasi</h3>
+          <p>HIMA Sistem Informasi merupakan organisasi kemahasiswaan yang mendorong anggotanya untuk aktif, kreatif, dan berkontribusi dalam lingkungan kampus.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">◎</div><h3>Tujuan Kami</h3>
+          <p>Mengembangkan soft skill dan hard skill, membangun rasa kekeluargaan, serta menjadi jembatan komunikasi antara mahasiswa dan program studi.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">♡</div><h3>Nilai Organisasi</h3>
+          <p>Menjunjung tinggi kerja sama, tanggung jawab, kreativitas, keterbukaan, dan semangat belajar dalam setiap kegiatan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="activities" id="kegiatan">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">AKTIF DAN PRODUKTIF</p>
+          <h2>Kegiatan Organisasi</h2>
+          <p>Berbagai kegiatan untuk menambah pengalaman dan mengembangkan potensi anggota.</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card"><span class="activity-number">01</span><div><h3>Seminar & Workshop</h3><p>Belajar hal baru bersama praktisi dan pemateri inspiratif.</p></div></article>
+          <article class="activity-card"><span class="activity-number">02</span><div><h3>Pengabdian Masyarakat</h3><p>Berbagi ilmu dan memberikan kontribusi positif bagi masyarakat.</p></div></article>
+          <article class="activity-card"><span class="activity-number">03</span><div><h3>Keakraban & Kolaborasi</h3><p>Membangun relasi, kekompakan, dan rasa kekeluargaan.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section registration-section" id="pendaftaran">
+      <div class="container registration-layout">
+        <div class="registration-copy">
+          <p class="eyebrow">PENERIMAAN ANGGOTA BARU</p>
+          <h2>Yuk, jadi bagian dari keluarga HIMA SI!</h2>
+          <p>Isi formulir berikut dengan data yang benar. Pastikan semua kolom sudah terisi sebelum mengirim pendaftaran.</p>
+          <div class="benefit"><span>✓</span> Menambah pengalaman organisasi</div>
+          <div class="benefit"><span>✓</span> Memperluas relasi pertemanan</div>
+          <div class="benefit"><span>✓</span> Mengembangkan potensi diri</div>
+        </div>
+        <form class="registration-form" id="registrationForm" novalidate>
+          <h3>Formulir Pendaftaran</h3>
+          <p class="form-intro">Lengkapi informasi diri kamu di bawah ini.</p>
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span>*</span></label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+            <small class="error-message" id="namaError"></small>
+          </div>
+          <div class="form-group">
+            <label for="nim">NIM <span>*</span></label>
+            <input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required>
+            <small class="error-message" id="nimError"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span>*</span></label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            <small class="error-message" id="emailError"></small>
+          </div>
+          <div class="form-group">
+            <label for="prodi">Program Studi <span>*</span></label>
+            <select id="prodi" name="prodi" required>
+              <option value="">Pilih program studi</option>
+              <option value="Sistem Informasi">Sistem Informasi</option>
+              <option value="Informatika">Informatika</option>
+              <option value="Manajemen Informatika">Manajemen Informatika</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+            <small class="error-message" id="prodiError"></small>
+          </div>
+          <div class="form-group">
+            <label for="alasan">Alasan Bergabung <span>*</span></label>
+            <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan alasan kamu ingin bergabung..." required></textarea>
+            <small class="error-message" id="alasanError"></small>
+          </div>
+          <button class="button primary submit-button" type="submit">Kirim Pendaftaran <span>→</span></button>
+          <p class="required-note">* Wajib diisi</p>
+          <div class="notice" id="successNotice" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#beranda">✦ HIMA<span>SI</span></a>
+      <p>Himpunan Mahasiswa Sistem Informasi</p>
+      <p class="copyright">© 2026 HIMA SI. Dibuat untuk kebutuhan informasi dan pendaftaran anggota.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
